@@ -1,0 +1,29 @@
+/* Apex Rush GP — page styling. The game draws everything on one canvas;
+   this sheet only frames the page around it. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #101418;
+  min-height: 100vh;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#screen {
+  display: block;
+  width: min(100vw, 160vh);
+  height: auto;
+  background: #2e7d32;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+}
